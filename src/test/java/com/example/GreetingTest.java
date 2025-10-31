@@ -1,8 +1,22 @@
+package com.example;
+
+import org.junit.jupiter.api.Test;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+
+class GreetingTest {
+
+    @Test
+    void testHelloBasic() {
+        Greeting greeting = new Greeting();
+        String result = greeting.sayHello("World");
+        assertEquals("Hello, World", result);
+    }
+}
 Java
 @Test
-void testHelloBasic() {
-// โค้ดจะแดงเถือก เพราะ Greeting ยงัไมม่ ี
+void testHelloNull() {
     Greeting greeting = new Greeting();
-    String result = greeting.sayHello("World");
-    assertEquals("Hello, World", result);
+    String result = greeting.sayHello(null);
+    assertEquals("Hello, Friend", result);
 }
+
